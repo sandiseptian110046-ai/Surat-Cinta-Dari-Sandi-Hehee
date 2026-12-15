@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surat Kecil Buat Kamu 🧸💌</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="floating-bg"></div>
+
+    <!-- Tahap 1: Amplop Pembuka -->
+    <div class="container" id="envelope-screen">
+        <div class="badge-top">💌 Haloo Acaaa akuu ada bikin sesuatu nih buat kamu</div>
+        <div class="envelope-wrapper" id="open-envelope-btn" role="button" tabindex="0">
+            <div class="envelope">
+                <div class="flap"></div>
+                <div class="body"></div>
+                <div class="seal-sticker">🥺👉👈</div>
+            </div>
+            <p class="tap-hint">Coba pencet suratnya yaa Acaaa</p>
+        </div>
+    </div>
+
+    <!-- Tahap 2: Kartu 3 Slide Singkat -->
+    <div class="container hidden" id="letter-screen">
+        <div class="card">
+            <!-- Bar Progres -->
+            <div class="progress-wrapper">
+                <div class="progress-bar" id="progress-bar"></div>
+            </div>
+            <div class="slide-counter" id="slide-counter">1 / 3</div>
+
+            <!-- Slide 1 -->
+            <div class="slide active" id="slide-1">
+                <div class="sticker-box wobble">🙇‍♂️</div>
+                <h1 class="cute-title">Acaaa maaff yaa</h1>
+                <p>Aku minta maaaff yaa sayanggg tadi siang aku tidaa sengaja read chat kamuu, akuu bakalan usahain supayaa tidaa kejadian lagii</p>
+                <button type="button" class="btn-primary js-next-btn" data-target="2">Lanjut ➔</button>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="slide" id="slide-2">
+                <div class="sticker-box pulse" id="plead-sticker">🥺</div>
+                <h1 class="cute-title">Acaaa maafinn akuu tidaa</h1>
+                <p id="plead-text">Kamuu maafinn akuu tidaa Acaa sayanggkuu cintaakuuu</p>
+                <div class="btn-group action-zone">
+                    <button type="button" class="btn-yes" id="btn-forgive">Iya, Aku Maafin ❤️</button>
+                    <button type="button" class="btn-tease" id="btn-grumpy">Masih Ngambek 😤</button>
+                </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="slide" id="slide-3">
+                <div class="sticker-box bounce">🥳💖</div>
+                <h1 class="cute-title">Yeyyyyy berarti kitaa udaa baikann yaa Acaaa</h1>
+                <p>Makasiii banyakkk yaa udaaa maafinn akuu, akuuu usahainn tidaa akan terulangg lagii sayanggg</p>
+                <div class="ticket-box">
+                    <span>🎟️ YEYYYY KAMU DAPAT KUPON TRAKTIR & PELUKAN DARII AKUUU</span>
+                    <small>Gratis tanpaa syarat • Berlakuu seumur hidupp yaa sayanggg</small>
+                </div>
+                <button type="button" class="btn-secondary" id="btn-reset">Baca Ulang ↺</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
